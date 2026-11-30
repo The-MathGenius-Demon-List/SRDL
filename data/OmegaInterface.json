@@ -8,5 +8,10 @@
     "percentToQualify": "45",
     "password": "HMMMMMMMMM",
     "records": [
+        {
+            "user": "fusion425",
+            "link": "https://www.youtube.com/watch?v=uDiZNv-qrcE",
+            "percent": 100
+        }
     ]
 }
