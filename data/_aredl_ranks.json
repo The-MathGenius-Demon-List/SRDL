@@ -2262,5 +2262,9 @@
     "BROWNOIX": {
         "rank": 1082,
         "method": "AREDL API: level ID"
+    },
+    "UltraParacosm": {
+        "rank": 21,
+        "method": "AREDL API: level ID"
     }
 }
