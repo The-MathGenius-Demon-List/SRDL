@@ -211,6 +211,10 @@
         "rank": 156,
         "method": "AREDL API: level ID"
     },
+    "Esfera": {
+        "rank": 158,
+        "method": "AREDL API: level ID"
+    },
     "HardMachine": {
         "rank": 168,
         "method": "AREDL API: level ID"
