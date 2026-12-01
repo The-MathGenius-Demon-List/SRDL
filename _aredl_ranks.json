@@ -211,6 +211,10 @@
         "rank": 156,
         "method": "AREDL API: level ID"
     },
+    "Esfera": {
+        "rank": 158,
+        "method": "AREDL API: level ID"
+    },
     "HardMachine": {
         "rank": 168,
         "method": "AREDL API: level ID"
@@ -779,10 +783,6 @@
         "rank": 516,
         "method": "AREDL API: level ID"
     },
-    "RGB": {
-        "rank": 516,
-        "method": "AREDL API: level ID"
-    },
     "Springtime": {
         "rank": 518,
         "method": "AREDL API: level ID"
@@ -1073,10 +1073,6 @@
     },
     "milo": {
         "rank": 712,
-        "method": "AREDL API: level ID"
-    },
-    "Erebussy": {
-        "rank": 716,
         "method": "AREDL API: level ID"
     },
     "ErebuSPlatnuu": {
@@ -2025,10 +2021,6 @@
     },
     "AirTech": {
         "rank": 1373,
-        "method": "AREDL API: level ID"
-    },
-    "EZR": {
-        "rank": 1374,
         "method": "AREDL API: level ID"
     },
     "EliteZRebirth": {
