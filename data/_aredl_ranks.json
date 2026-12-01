@@ -199,6 +199,10 @@
         "rank": 152,
         "method": "AREDL API: level ID"
     },
+    "Esfera": {
+        "rank": 158,
+        "method": "AREDL API: level ID"
+    },
     "Trueffet": {
         "rank": 154,
         "method": "AREDL API: level ID"
@@ -209,10 +213,6 @@
     },
     "Fragile": {
         "rank": 156,
-        "method": "AREDL API: level ID"
-    },
-    "Esfera": {
-        "rank": 158,
         "method": "AREDL API: level ID"
     },
     "HardMachine": {
@@ -1159,6 +1159,10 @@
         "rank": 763,
         "method": "AREDL API: level ID"
     },
+    "TikTok": {
+        "rank": 765,
+        "method": "Neighbor estimate"
+    },
     "TheHellOrigin": {
         "rank": 767,
         "method": "AREDL API: level ID"
@@ -1206,6 +1210,10 @@
     "Asmodeus": {
         "rank": 790,
         "method": "AREDL API: level ID"
+    },
+    "CaliforniaGirls": {
+        "rank": 791.5,
+        "method": "Neighbor estimate"
     },
     "SilentiumGradas": {
         "rank": 793,
@@ -1535,6 +1543,10 @@
         "rank": 1040,
         "method": "AREDL API: level ID"
     },
+    "wantu": {
+        "rank": 1045,
+        "method": "Neighbor estimate"
+    },
     "ShapeoftheSun": {
         "rank": 1050,
         "method": "AREDL API: level ID"
@@ -1703,6 +1715,10 @@
         "rank": 1164,
         "method": "AREDL API: level ID"
     },
+    "windswept": {
+        "rank": 1166,
+        "method": "Neighbor estimate"
+    },
     "Dualist2P": {
         "rank": 1168,
         "method": "AREDL API: level ID"
@@ -1750,6 +1766,10 @@
     "4Elements": {
         "rank": 1175,
         "method": "AREDL API: level ID"
+    },
+    "BeeCat": {
+        "rank": 1189,
+        "method": "Neighbor estimate"
     },
     "AnotherPhase": {
         "rank": 1203,
@@ -1851,10 +1871,6 @@
         "rank": 1261,
         "method": "AREDL API: level ID"
     },
-    "TMWNE": {
-        "rank": 1262,
-        "method": "AREDL API: level ID"
-    },
     "standinthesnow": {
         "rank": 1267,
         "method": "AREDL API: level ID"
@@ -1881,6 +1897,10 @@
     },
     "Aksion": {
         "rank": 1286,
+        "method": "AREDL API: level ID"
+    },
+    "TMWNE": {
+        "rank": 1262,
         "method": "AREDL API: level ID"
     },
     "Psychotic": {
@@ -1958,6 +1978,10 @@
     "ILOVECYAN": {
         "rank": 1333,
         "method": "AREDL API: level ID"
+    },
+    "elixir": {
+        "rank": 1333.5,
+        "method": "Neighbor estimate"
     },
     "RedWorldRebirth": {
         "rank": 1334,
@@ -2051,6 +2075,10 @@
         "rank": 1385,
         "method": "AREDL API: level ID"
     },
+    "NeonGuts": {
+        "rank": 1376,
+        "method": "AREDL API: level ID"
+    },
     "itback": {
         "rank": 1389,
         "method": "AREDL API: level ID"
@@ -2095,16 +2123,16 @@
         "rank": 1411,
         "method": "AREDL API: level ID"
     },
-    "TGII": {
-        "rank": 1414,
-        "method": "AREDL API: level ID"
-    },
     "Clocktower": {
         "rank": 1422,
         "method": "AREDL API: level ID"
     },
     "Hypersonic": {
         "rank": 1423,
+        "method": "AREDL API: level ID"
+    },
+    "TGII": {
+        "rank": 1414,
         "method": "AREDL API: level ID"
     },
     "Falsch": {
@@ -2203,6 +2231,10 @@
         "rank": 1473,
         "method": "AREDL API: level ID"
     },
+    "Vibe1": {
+        "rank": 1473.5,
+        "method": "Neighbor estimate"
+    },
     "Fishe": {
         "rank": 1474,
         "method": "AREDL API: level ID"
@@ -2213,6 +2245,10 @@
     },
     "NEBULA": {
         "rank": 1477,
+        "method": "AREDL API: level ID"
+    },
+    "TungTungSahurcles": {
+        "rank": 1488,
         "method": "AREDL API: level ID"
     },
     "Uprise": {
@@ -2230,6 +2266,10 @@
     "FFG": {
         "rank": 1464,
         "method": "AREDL API: level ID"
+    },
+    "Cure": {
+        "rank": 1464,
+        "method": "Neighbor estimate"
     },
     "FISHFISHGODMODE": {
         "rank": 1464,
@@ -2343,6 +2383,10 @@
         "rank": 1532,
         "method": "AREDL API: level ID"
     },
+    "TwoZero": {
+        "rank": 1577,
+        "method": "AREDL API: level ID"
+    },
     "verisimilitude": {
         "rank": 1534,
         "method": "AREDL API: level ID"
@@ -2350,6 +2394,10 @@
     "SpectralRender": {
         "rank": 1529.5,
         "method": "Neighbor estimate"
+    },
+    "TheDepthsAbove": {
+        "rank": 1585,
+        "method": "AREDL API: level ID"
     },
     "verismilitude": {
         "rank": 1534,
@@ -2366,6 +2414,10 @@
     "phantasmagoria-whlt": {
         "rank": 1538,
         "method": "AREDL API: level ID"
+    },
+    "Animosity": {
+        "rank": 1536,
+        "method": "Neighbor estimate"
     },
     "FdUnnerfed": {
         "rank": 1534,
@@ -2421,10 +2473,6 @@
     },
     "CognitiveCapacity": {
         "rank": 1574,
-        "method": "AREDL API: level ID"
-    },
-    "TwoZero": {
-        "rank": 1577,
         "method": "AREDL API: level ID"
     },
     "FEELALIVE": {
@@ -2545,6 +2593,10 @@
     },
     "BangGang2P": {
         "rank": 1620,
+        "method": "AREDL API: level ID"
+    },
+    "OVERDRIVEsmango23": {
+        "rank": 1525,
         "method": "AREDL API: level ID"
     },
     "BasedGang2P": {
