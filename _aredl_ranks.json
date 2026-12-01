@@ -1,0 +1,2650 @@
+{
+    "TidalWave": {
+        "rank": 7,
+        "method": "AREDL API: level ID"
+    },
+    "AWT": {
+        "rank": 16,
+        "method": "AREDL API: level ID"
+    },
+    "SilentClubstep": {
+        "rank": 19,
+        "method": "AREDL API: level ID"
+    },
+    "UltraParacosm": {
+        "rank": 21,
+        "method": "AREDL API: level ID"
+    },
+    "DefeatedCircles": {
+        "rank": 24,
+        "method": "AREDL API: level ID"
+    },
+    "FORESTOFSPIKES": {
+        "rank": 26,
+        "method": "AREDL API: level ID"
+    },
+    "Acheron": {
+        "rank": 27,
+        "method": "AREDL API: level ID"
+    },
+    "Kyouki": {
+        "rank": 33,
+        "method": "AREDL API: level ID"
+    },
+    "Slaughterhouse": {
+        "rank": 39,
+        "method": "AREDL API: level ID"
+    },
+    "KOCMOC": {
+        "rank": 41,
+        "method": "AREDL API: level ID"
+    },
+    "BEINGHOME": {
+        "rank": 42,
+        "method": "AREDL API: level ID"
+    },
+    "Deimos-ItsHybrid": {
+        "rank": 43,
+        "method": "AREDL API: level ID"
+    },
+    "CHIL": {
+        "rank": 44,
+        "method": "AREDL API: level ID"
+    },
+    "SakupenCircles": {
+        "rank": 47,
+        "method": "AREDL API: level ID"
+    },
+    "EyesInTheWater": {
+        "rank": 51,
+        "method": "AREDL API: level ID"
+    },
+    "Firework": {
+        "rank": 54,
+        "method": "AREDL API: level ID"
+    },
+    "KOSETSU": {
+        "rank": 58,
+        "method": "AREDL API: level ID"
+    },
+    "Poocubed": {
+        "rank": 65,
+        "method": "AREDL API: level ID"
+    },
+    "MINUSdry": {
+        "rank": 67,
+        "method": "AREDL API: level ID"
+    },
+    "TheHallucination": {
+        "rank": 69,
+        "method": "AREDL API: level ID"
+    },
+    "SaulGoodman": {
+        "rank": 71,
+        "method": "AREDL API: level ID"
+    },
+    "EdgeOfDestiny": {
+        "rank": 76,
+        "method": "AREDL API: level ID"
+    },
+    "SevvendClubstep": {
+        "rank": 75,
+        "method": "AREDL API: level ID"
+    },
+    "ThePlunge": {
+        "rank": 79,
+        "method": "AREDL API: level ID"
+    },
+    "SolarFlare": {
+        "rank": 80,
+        "method": "AREDL API: level ID"
+    },
+    "CHROMACAVE": {
+        "rank": 87,
+        "method": "AREDL API: level ID"
+    },
+    "TheYangire": {
+        "rank": 96,
+        "method": "AREDL API: level ID"
+    },
+    "ORDINARY": {
+        "rank": 98,
+        "method": "AREDL API: level ID"
+    },
+    "Arcturus": {
+        "rank": 108,
+        "method": "AREDL API: level ID"
+    },
+    "SonicWaveInfinity": {
+        "rank": 112,
+        "method": "AREDL API: level ID"
+    },
+    "Tartarus": {
+        "rank": 113,
+        "method": "AREDL API: level ID"
+    },
+    "NaturalDisaster": {
+        "rank": 119,
+        "method": "AREDL API: level ID"
+    },
+    "TheGolden": {
+        "rank": 123,
+        "method": "AREDL API: level ID"
+    },
+    "THEROCKHOUSE": {
+        "rank": 124,
+        "method": "Neighbor estimate"
+    },
+    "Oblivion": {
+        "rank": 125,
+        "method": "AREDL API: level ID"
+    },
+    "ViprinUFO": {
+        "rank": 126,
+        "method": "AREDL API: level ID"
+    },
+    "AtomicCannonMkIII": {
+        "rank": 128,
+        "method": "AREDL API: level ID"
+    },
+    "TheNautical": {
+        "rank": 128.5,
+        "method": "Neighbor estimate"
+    },
+    "TerminalRampancy": {
+        "rank": 129,
+        "method": "AREDL API: level ID"
+    },
+    "VerdantLandscape": {
+        "rank": 130,
+        "method": "AREDL API: level ID"
+    },
+    "UNKNOWN": {
+        "rank": 134,
+        "method": "AREDL API: level ID"
+    },
+    "Shukketsu": {
+        "rank": 137,
+        "method": "AREDL API: level ID"
+    },
+    "CriticalHeat": {
+        "rank": 141,
+        "method": "AREDL API: level ID"
+    },
+    "Graceful": {
+        "rank": 145,
+        "method": "AREDL API: level ID"
+    },
+    "paranoiaamplitron": {
+        "rank": 146,
+        "method": "AREDL API: level ID"
+    },
+    "StarlitStroll": {
+        "rank": 147,
+        "method": "AREDL API: level ID"
+    },
+    "TheParoxysmofRage": {
+        "rank": 148,
+        "method": "AREDL API: level ID"
+    },
+    "BloodEcho": {
+        "rank": 149,
+        "method": "AREDL API: level ID"
+    },
+    "AerialGleam": {
+        "rank": 140,
+        "method": "AREDL API: level ID"
+    },
+    "Henken": {
+        "rank": 152,
+        "method": "AREDL API: level ID"
+    },
+    "Trueffet": {
+        "rank": 154,
+        "method": "AREDL API: level ID"
+    },
+    "Kenos": {
+        "rank": 155,
+        "method": "AREDL API: level ID"
+    },
+    "Fragile": {
+        "rank": 156,
+        "method": "AREDL API: level ID"
+    },
+    "HardMachine": {
+        "rank": 168,
+        "method": "AREDL API: level ID"
+    },
+    "DISSONANCE": {
+        "rank": 169,
+        "method": "AREDL API: level ID"
+    },
+    "CrackheadCircles": {
+        "rank": 170,
+        "method": "AREDL API: level ID"
+    },
+    "Zodiac": {
+        "rank": 172,
+        "method": "AREDL API: level ID"
+    },
+    "JudgementKnights": {
+        "rank": 178,
+        "method": "AREDL API: level ID"
+    },
+    "Widestep": {
+        "rank": 181,
+        "method": "AREDL API: level ID"
+    },
+    "ColdSweat": {
+        "rank": 189,
+        "method": "AREDL API: level ID"
+    },
+    "Enjoy": {
+        "rank": 189.5,
+        "method": "Neighbor estimate"
+    },
+    "Promethean": {
+        "rank": 190,
+        "method": "AREDL API: level ID"
+    },
+    "FACESHOPPING": {
+        "rank": 190.5,
+        "method": "Neighbor estimate"
+    },
+    "Renevant": {
+        "rank": 191,
+        "method": "AREDL API: level ID"
+    },
+    "ThinkingSpace": {
+        "rank": 192,
+        "method": "AREDL API: level ID"
+    },
+    "shimmeramp": {
+        "rank": 198,
+        "method": "AREDL API: level ID"
+    },
+    "CalculatorCore": {
+        "rank": 194,
+        "method": "AREDL API: level ID"
+    },
+    "SkyShredder": {
+        "rank": 200,
+        "method": "AREDL API: level ID"
+    },
+    "CrimsonPlanet": {
+        "rank": 201,
+        "method": "AREDL API: level ID"
+    },
+    "AxiomAsterism": {
+        "rank": 204,
+        "method": "AREDL API: level ID"
+    },
+    "CosmicCyclone": {
+        "rank": 208,
+        "method": "AREDL API: level ID"
+    },
+    "Cognition": {
+        "rank": 209,
+        "method": "AREDL API: level ID"
+    },
+    "AtomicCannonMkII": {
+        "rank": 212,
+        "method": "AREDL API: level ID"
+    },
+    "qoUEO": {
+        "rank": 240,
+        "method": "AREDL API: level ID"
+    },
+    "Ta1LSD0ll": {
+        "rank": 217,
+        "method": "AREDL API: level ID"
+    },
+    "RUST": {
+        "rank": 218,
+        "method": "AREDL API: level ID"
+    },
+    "LucidNightmares": {
+        "rank": 222,
+        "method": "AREDL API: level ID"
+    },
+    "Cobwebs": {
+        "rank": 224,
+        "method": "AREDL API: level ID"
+    },
+    "OmegaInterface": {
+        "rank": 226,
+        "method": "AREDL API: level ID"
+    },
+    "LaunchpadLabyrinth": {
+        "rank": 229,
+        "method": "AREDL API: level ID"
+    },
+    "SUPERHATEMEWORLD": {
+        "rank": 233,
+        "method": "AREDL API: level ID"
+    },
+    "Ragnarok": {
+        "rank": 239,
+        "method": "AREDL API: level ID"
+    },
+    "DescentIntoExile": {
+        "rank": 245,
+        "method": "AREDL API: level ID"
+    },
+    "DeepBass": {
+        "rank": 246,
+        "method": "AREDL API: level ID"
+    },
+    "Amalgam": {
+        "rank": 247,
+        "method": "AREDL API: level ID"
+    },
+    "SilentClub": {
+        "rank": 252,
+        "method": "AREDL API: level ID"
+    },
+    "LD50": {
+        "rank": 257,
+        "method": "AREDL API: level ID"
+    },
+    "DsinK": {
+        "rank": 259,
+        "method": "AREDL API: level ID"
+    },
+    "Bloodlust": {
+        "rank": 264,
+        "method": "AREDL API: level ID"
+    },
+    "EscapeRoom": {
+        "rank": 265,
+        "method": "AREDL API: level ID"
+    },
+    "Shardscapes": {
+        "rank": 267,
+        "method": "AREDL API: level ID"
+    },
+    "nojokes": {
+        "rank": 268,
+        "method": "AREDL API: level ID"
+    },
+    "Terminux": {
+        "rank": 270,
+        "method": "AREDL API: level ID"
+    },
+    "Nhelv": {
+        "rank": 276,
+        "method": "AREDL API: level ID"
+    },
+    "DeimosEndlevel": {
+        "rank": 281,
+        "method": "AREDL API: level ID"
+    },
+    "BloodyKnuckles": {
+        "rank": 282,
+        "method": "Neighbor estimate"
+    },
+    "Congregation": {
+        "rank": 283,
+        "method": "AREDL API: level ID"
+    },
+    "Sazerix": {
+        "rank": 284,
+        "method": "AREDL API: level ID"
+    },
+    "Sigma": {
+        "rank": 285,
+        "method": "AREDL API: level ID"
+    },
+    "KnightsofThunder": {
+        "rank": 291,
+        "method": "AREDL API: level ID"
+    },
+    "AtomicCannon": {
+        "rank": 293,
+        "method": "AREDL API: level ID"
+    },
+    "Fog": {
+        "rank": 294,
+        "method": "AREDL API: level ID"
+    },
+    "Cicatrize": {
+        "rank": 296,
+        "method": "AREDL API: level ID"
+    },
+    "DustBowl": {
+        "rank": 297,
+        "method": "AREDL API: level ID"
+    },
+    "Fragmented": {
+        "rank": 302,
+        "method": "AREDL API: level ID"
+    },
+    "Kowareta": {
+        "rank": 304,
+        "method": "AREDL API: level ID"
+    },
+    "EndoftheUniverse": {
+        "rank": 306,
+        "method": "AREDL API: level ID"
+    },
+    "Ouroboros": {
+        "rank": 307,
+        "method": "AREDL API: level ID"
+    },
+    "CONNECT": {
+        "rank": 308,
+        "method": "AREDL API: level ID"
+    },
+    "thewiener": {
+        "rank": 312,
+        "method": "AREDL API: level ID"
+    },
+    "Hardry": {
+        "rank": 313,
+        "method": "AREDL API: level ID"
+    },
+    "FrozenCave": {
+        "rank": 317,
+        "method": "AREDL API: level ID"
+    },
+    "ArcticLights": {
+        "rank": 324,
+        "method": "AREDL API: level ID"
+    },
+    "Dedohexdragon": {
+        "rank": 326,
+        "method": "AREDL API: level ID"
+    },
+    "ROCKYROAD": {
+        "rank": 327,
+        "method": "AREDL API: level ID"
+    },
+    "PlasmaPulseFinale": {
+        "rank": 328,
+        "method": "AREDL API: level ID"
+    },
+    "SpectrumCyclone": {
+        "rank": 330,
+        "method": "AREDL API: level ID"
+    },
+    "StormingSummit": {
+        "rank": 333,
+        "method": "AREDL API: level ID"
+    },
+    "AquaticAuroras": {
+        "rank": 335,
+        "method": "AREDL API: level ID"
+    },
+    "FeverDream": {
+        "rank": 339,
+        "method": "AREDL API: level ID"
+    },
+    "Calamity": {
+        "rank": 342,
+        "method": "AREDL API: level ID"
+    },
+    "Technopunk": {
+        "rank": 349,
+        "method": "AREDL API: level ID"
+    },
+    "MidnightTokyo": {
+        "rank": 350,
+        "method": "AREDL API: level ID"
+    },
+    "Sparkling": {
+        "rank": 351,
+        "method": "AREDL API: level ID"
+    },
+    "EternalMoment": {
+        "rank": 357,
+        "method": "AREDL API: level ID"
+    },
+    "EdgeoftheWorld": {
+        "rank": 358,
+        "method": "AREDL API: level ID"
+    },
+    "ConTroller": {
+        "rank": 362,
+        "method": "AREDL API: level ID"
+    },
+    "Gamma": {
+        "rank": 366,
+        "method": "AREDL API: level ID"
+    },
+    "GoldenClub": {
+        "rank": 367,
+        "method": "AREDL API: level ID"
+    },
+    "HyperParacosm": {
+        "rank": 372,
+        "method": "AREDL API: level ID"
+    },
+    "Wasureta": {
+        "rank": 375,
+        "method": "AREDL API: level ID"
+    },
+    "Ryft": {
+        "rank": 376,
+        "method": "AREDL API: level ID"
+    },
+    "CyberneticCrescent": {
+        "rank": 379,
+        "method": "AREDL API: level ID"
+    },
+    "reesespotentially": {
+        "rank": 381,
+        "method": "AREDL API: level ID"
+    },
+    "Sewers": {
+        "rank": 382,
+        "method": "AREDL API: level ID"
+    },
+    "SinkAwedsy": {
+        "rank": 383,
+        "method": "AREDL API: level ID"
+    },
+    "SisuSonic": {
+        "rank": 386,
+        "method": "AREDL API: level ID"
+    },
+    "Necromancer": {
+        "rank": 388,
+        "method": "AREDL API: level ID"
+    },
+    "CersiaDifficult": {
+        "rank": 391,
+        "method": "AREDL API: level ID"
+    },
+    "Rage": {
+        "rank": 393,
+        "method": "AREDL API: level ID"
+    },
+    "ADOMANIA": {
+        "rank": 394,
+        "method": "AREDL API: level ID"
+    },
+    "ywbc2P": {
+        "rank": 395,
+        "method": "Neighbor estimate"
+    },
+    "SonicWaveRebirth": {
+        "rank": 396,
+        "method": "AREDL API: level ID"
+    },
+    "SonicWave": {
+        "rank": 397,
+        "method": "AREDL API: level ID"
+    },
+    "StygianStorm": {
+        "rank": 400.5,
+        "method": "Neighbor estimate"
+    },
+    "Yatagarasu": {
+        "rank": 404,
+        "method": "AREDL API: level ID"
+    },
+    "MINDRUSHold": {
+        "rank": 407,
+        "method": "Neighbor estimate"
+    },
+    "Kuzureta": {
+        "rank": 410,
+        "method": "AREDL API: level ID"
+    },
+    "ShmarleyVille": {
+        "rank": 412,
+        "method": "AREDL API: level ID"
+    },
+    "SunsetSandstorm": {
+        "rank": 413,
+        "method": "AREDL API: level ID"
+    },
+    "SilentiumClavas": {
+        "rank": 417,
+        "method": "AREDL API: level ID"
+    },
+    "rosedynamix-OG": {
+        "rank": 610,
+        "method": "AREDL API: level ID"
+    },
+    "TheHellNutz": {
+        "rank": 419,
+        "method": "AREDL API: level ID"
+    },
+    "xo": {
+        "rank": 420,
+        "method": "AREDL API: level ID"
+    },
+    "AlteredAscent": {
+        "rank": 422,
+        "method": "AREDL API: level ID"
+    },
+    "superprobablylevel": {
+        "rank": 424,
+        "method": "AREDL API: level ID"
+    },
+    "MoltenCore": {
+        "rank": 427,
+        "method": "AREDL API: level ID"
+    },
+    "CursedCorridor": {
+        "rank": 427.5,
+        "method": "Neighbor estimate"
+    },
+    "FridayVortex": {
+        "rank": 428,
+        "method": "AREDL API: level ID"
+    },
+    "Goner": {
+        "rank": 429,
+        "method": "AREDL API: level ID"
+    },
+    "CelestialForce": {
+        "rank": 430,
+        "method": "AREDL API: level ID"
+    },
+    "GenericWave": {
+        "rank": 433,
+        "method": "AREDL API: level ID"
+    },
+    "Freedom08": {
+        "rank": 436,
+        "method": "AREDL API: level ID"
+    },
+    "QuantumTheory": {
+        "rank": 440,
+        "method": "AREDL API: level ID"
+    },
+    "Erebus": {
+        "rank": 444,
+        "method": "AREDL API: level ID"
+    },
+    "DelebitOblivio": {
+        "rank": 445,
+        "method": "AREDL API: level ID"
+    },
+    "DarkFlare": {
+        "rank": 450,
+        "method": "AREDL API: level ID"
+    },
+    "TheHellTrinity": {
+        "rank": 451,
+        "method": "Neighbor estimate"
+    },
+    "TheHellTribute": {
+        "rank": 452,
+        "method": "AREDL API: level ID"
+    },
+    "ChromaticHaze": {
+        "rank": 453,
+        "method": "AREDL API: level ID"
+    },
+    "Timor": {
+        "rank": 455,
+        "method": "AREDL API: level ID"
+    },
+    "Tapwreck": {
+        "rank": 456,
+        "method": "AREDL API: level ID"
+    },
+    "RELENTLESS": {
+        "rank": 458,
+        "method": "AREDL API: level ID"
+    },
+    "WOW": {
+        "rank": 459,
+        "method": "AREDL API: level ID"
+    },
+    "LucidChaos": {
+        "rank": 469,
+        "method": "AREDL API: level ID"
+    },
+    "DDiamond": {
+        "rank": 470,
+        "method": "AREDL API: level ID"
+    },
+    "Catalyze": {
+        "rank": 471,
+        "method": "AREDL API: level ID"
+    },
+    "DevilVortex": {
+        "rank": 473,
+        "method": "AREDL API: level ID"
+    },
+    "Dreams": {
+        "rank": 477,
+        "method": "AREDL API: level ID"
+    },
+    "FRX": {
+        "rank": 478,
+        "method": "AREDL API: level ID"
+    },
+    "DubKoreX": {
+        "rank": 479,
+        "method": "AREDL API: level ID"
+    },
+    "ConFusion": {
+        "rank": 481,
+        "method": "AREDL API: level ID"
+    },
+    "Paroxysm": {
+        "rank": 483,
+        "method": "AREDL API: level ID"
+    },
+    "RetentionRush": {
+        "rank": 486,
+        "method": "AREDL API: level ID"
+    },
+    "LateralMyst": {
+        "rank": 489,
+        "method": "AREDL API: level ID"
+    },
+    "Pingas21": {
+        "rank": 492,
+        "method": "AREDL API: level ID"
+    },
+    "Luxtra": {
+        "rank": 504,
+        "method": "AREDL API: level ID"
+    },
+    "Apollo11": {
+        "rank": 508,
+        "method": "AREDL API: level ID"
+    },
+    "TheCinnyBun": {
+        "rank": 510,
+        "method": "AREDL API: level ID"
+    },
+    "CadregaCity": {
+        "rank": 511,
+        "method": "AREDL API: level ID"
+    },
+    "Charon": {
+        "rank": 509.5,
+        "method": "Neighbor estimate"
+    },
+    "DigitalDescent": {
+        "rank": 512,
+        "method": "AREDL API: level ID"
+    },
+    "StalemateRedux": {
+        "rank": 513,
+        "method": "AREDL API: level ID"
+    },
+    "ZAPHKIEL": {
+        "rank": 515,
+        "method": "AREDL API: level ID"
+    },
+    "RedBlueGreen": {
+        "rank": 516,
+        "method": "AREDL API: level ID"
+    },
+    "RGB": {
+        "rank": 516,
+        "method": "AREDL API: level ID"
+    },
+    "Springtime": {
+        "rank": 518,
+        "method": "AREDL API: level ID"
+    },
+    "AuroralDarkness": {
+        "rank": 530,
+        "method": "AREDL API: level ID"
+    },
+    "SoulbounD": {
+        "rank": 535,
+        "method": "AREDL API: level ID"
+    },
+    "Killbot": {
+        "rank": 537,
+        "method": "AREDL API: level ID"
+    },
+    "Demonicat": {
+        "rank": 538,
+        "method": "AREDL API: level ID"
+    },
+    "DeltaInterface": {
+        "rank": 541,
+        "method": "AREDL API: level ID"
+    },
+    "SinisterIncision": {
+        "rank": 542,
+        "method": "AREDL API: level ID"
+    },
+    "TheMoonBelow": {
+        "rank": 543,
+        "method": "AREDL API: level ID"
+    },
+    "findtheanswer": {
+        "rank": 545,
+        "method": "AREDL API: level ID"
+    },
+    "ArtificialAscent": {
+        "rank": 546,
+        "method": "AREDL API: level ID"
+    },
+    "Fabrication": {
+        "rank": 548,
+        "method": "AREDL API: level ID"
+    },
+    "FutureChaos": {
+        "rank": 553,
+        "method": "AREDL API: level ID"
+    },
+    "Martin": {
+        "rank": 551.5,
+        "method": "Neighbor estimate"
+    },
+    "LowDeath": {
+        "rank": 554,
+        "method": "AREDL API: level ID"
+    },
+    "OccultOutcry": {
+        "rank": 557,
+        "method": "AREDL API: level ID"
+    },
+    "StepToHell": {
+        "rank": 558,
+        "method": "AREDL API: level ID"
+    },
+    "BeteNoire": {
+        "rank": 560,
+        "method": "AREDL API: level ID"
+    },
+    "Crystal": {
+        "rank": 562,
+        "method": "AREDL API: level ID"
+    },
+    "NightRider": {
+        "rank": 566,
+        "method": "AREDL API: level ID"
+    },
+    "Edelweiss": {
+        "rank": 570,
+        "method": "AREDL API: level ID"
+    },
+    "PolygonalParadox": {
+        "rank": 571,
+        "method": "AREDL API: level ID"
+    },
+    "MissingBenefits": {
+        "rank": 576,
+        "method": "AREDL API: level ID"
+    },
+    "AuroralAscent": {
+        "rank": 580,
+        "method": "AREDL API: level ID"
+    },
+    "QuantumProcessing": {
+        "rank": 581,
+        "method": "AREDL API: level ID"
+    },
+    "Dualies": {
+        "rank": 582,
+        "method": "AREDL API: level ID"
+    },
+    "VIPER": {
+        "rank": 584,
+        "method": "AREDL API: level ID"
+    },
+    "BlackBlizzard": {
+        "rank": 588,
+        "method": "AREDL API: level ID"
+    },
+    "distraught": {
+        "rank": 589,
+        "method": "AREDL API: level ID"
+    },
+    "EtherealArtifice": {
+        "rank": 591,
+        "method": "AREDL API: level ID"
+    },
+    "QuaoarFlosia": {
+        "rank": 594,
+        "method": "AREDL API: level ID"
+    },
+    "AstralDivinity": {
+        "rank": 601,
+        "method": "AREDL API: level ID"
+    },
+    "Glowy": {
+        "rank": 603,
+        "method": "AREDL API: level ID"
+    },
+    "StaticIgnition": {
+        "rank": 607,
+        "method": "AREDL API: level ID"
+    },
+    "DisasterDive": {
+        "rank": 608,
+        "method": "AREDL API: level ID"
+    },
+    "Shiranai": {
+        "rank": 606.5,
+        "method": "Neighbor estimate"
+    },
+    "MISFIRE": {
+        "rank": 609,
+        "method": "AREDL API: level ID"
+    },
+    "VoidWave": {
+        "rank": 612,
+        "method": "AREDL API: level ID"
+    },
+    "NeverBeatIt": {
+        "rank": 616,
+        "method": "AREDL API: level ID"
+    },
+    "BaushaVortex": {
+        "rank": 617,
+        "method": "AREDL API: level ID"
+    },
+    "BalenguVortex": {
+        "rank": 619,
+        "method": "AREDL API: level ID"
+    },
+    "BBBBBBBBBBBBBBBBBBBB": {
+        "rank": 620,
+        "method": "AREDL API: level ID"
+    },
+    "Collapsefwefwe": {
+        "rank": 627,
+        "method": "AREDL API: level ID"
+    },
+    "TheHellZone": {
+        "rank": 631,
+        "method": "AREDL API: level ID"
+    },
+    "TheHellField": {
+        "rank": 635,
+        "method": "AREDL API: level ID"
+    },
+    "eternalentropy": {
+        "rank": 634,
+        "method": "AREDL API: level ID"
+    },
+    "AirFryer": {
+        "rank": 636,
+        "method": "AREDL API: level ID"
+    },
+    "Ziroikabi": {
+        "rank": 638,
+        "method": "AREDL API: level ID"
+    },
+    "FuriousFlames": {
+        "rank": 640,
+        "method": "AREDL API: level ID"
+    },
+    "Hyperchaos": {
+        "rank": 641,
+        "method": "AREDL API: level ID"
+    },
+    "TheSulphurSea": {
+        "rank": 643,
+        "method": "AREDL API: level ID"
+    },
+    "Hatred": {
+        "rank": 645,
+        "method": "AREDL API: level ID"
+    },
+    "BreakoutRedux": {
+        "rank": 646,
+        "method": "AREDL API: level ID"
+    },
+    "Berserk": {
+        "rank": 654,
+        "method": "AREDL API: level ID"
+    },
+    "EndOfTheWorld": {
+        "rank": 654.5,
+        "method": "Neighbor estimate"
+    },
+    "AuditoryBreaker": {
+        "rank": 659,
+        "method": "AREDL API: level ID"
+    },
+    "lodindafishwasher": {
+        "rank": 660,
+        "method": "AREDL API: level ID"
+    },
+    "SurgeOfTheShield": {
+        "rank": 665,
+        "method": "AREDL API: level ID"
+    },
+    "SpectrumSplit": {
+        "rank": 667,
+        "method": "AREDL API: level ID"
+    },
+    "HyperParadox": {
+        "rank": 670,
+        "method": "AREDL API: level ID"
+    },
+    "CHROMAII": {
+        "rank": 672,
+        "method": "AREDL API: level ID"
+    },
+    "TheHellWorld": {
+        "rank": 674,
+        "method": "AREDL API: level ID"
+    },
+    "SubSonic": {
+        "rank": 675,
+        "method": "AREDL API: level ID"
+    },
+    "UnfairEvening": {
+        "rank": 680,
+        "method": "AREDL API: level ID"
+    },
+    "TheHellInferno": {
+        "rank": 685,
+        "method": "AREDL API: level ID"
+    },
+    "KineticBypass": {
+        "rank": 688,
+        "method": "AREDL API: level ID"
+    },
+    "Boogie": {
+        "rank": 691,
+        "method": "AREDL API: level ID"
+    },
+    "Mujigae": {
+        "rank": 693,
+        "method": "AREDL API: level ID"
+    },
+    "ihateyou": {
+        "rank": 695,
+        "method": "AREDL API: level ID"
+    },
+    "SPEEDRUN": {
+        "rank": 705,
+        "method": "AREDL API: level ID"
+    },
+    "RateDemon": {
+        "rank": 706,
+        "method": "AREDL API: level ID"
+    },
+    "Dolos": {
+        "rank": 708,
+        "method": "AREDL API: level ID"
+    },
+    "Ithacropolis": {
+        "rank": 710,
+        "method": "AREDL API: level ID"
+    },
+    "milo": {
+        "rank": 712,
+        "method": "AREDL API: level ID"
+    },
+    "Erebussy": {
+        "rank": 716,
+        "method": "AREDL API: level ID"
+    },
+    "ErebuSPlatnuu": {
+        "rank": 716,
+        "method": "AREDL API: level ID"
+    },
+    "SUPERMAYOHATECLUB": {
+        "rank": 720,
+        "method": "AREDL API: level ID"
+    },
+    "kuiperbelt": {
+        "rank": 721,
+        "method": "AREDL API: level ID"
+    },
+    "Athanatos": {
+        "rank": 722,
+        "method": "AREDL API: level ID"
+    },
+    "CarnageMode": {
+        "rank": 725,
+        "method": "AREDL API: level ID"
+    },
+    "WildRose": {
+        "rank": 727,
+        "method": "AREDL API: level ID"
+    },
+    "NewRecord": {
+        "rank": 729,
+        "method": "AREDL API: level ID"
+    },
+    "ResetYourMind": {
+        "rank": 732,
+        "method": "AREDL API: level ID"
+    },
+    "CryothornHell": {
+        "rank": 741,
+        "method": "AREDL API: level ID"
+    },
+    "Mystic": {
+        "rank": 742,
+        "method": "AREDL API: level ID"
+    },
+    "Phobos": {
+        "rank": 746,
+        "method": "AREDL API: level ID"
+    },
+    "WcropoliX": {
+        "rank": 747,
+        "method": "AREDL API: level ID"
+    },
+    "TeaMZ": {
+        "rank": 748,
+        "method": "AREDL API: level ID"
+    },
+    "InfernalAbyss": {
+        "rank": 751,
+        "method": "AREDL API: level ID"
+    },
+    "SapphireAngel": {
+        "rank": 754,
+        "method": "AREDL API: level ID"
+    },
+    "WOBBLINGMACHINE2P": {
+        "rank": 756,
+        "method": "AREDL API: level ID"
+    },
+    "hotrod": {
+        "rank": 758,
+        "method": "AREDL API: level ID"
+    },
+    "BasedGangSolo": {
+        "rank": 759,
+        "method": "AREDL API: level ID"
+    },
+    "MadMansion": {
+        "rank": 760,
+        "method": "AREDL API: level ID"
+    },
+    "DisastrousDanceOff": {
+        "rank": 761,
+        "method": "AREDL API: level ID"
+    },
+    "S3NT1M3NT": {
+        "rank": 763,
+        "method": "AREDL API: level ID"
+    },
+    "TheHellOrigin": {
+        "rank": 767,
+        "method": "AREDL API: level ID"
+    },
+    "MDT": {
+        "rank": 771,
+        "method": "AREDL API: level ID"
+    },
+    "AbandonedPlanet": {
+        "rank": 766,
+        "method": "AREDL API: level ID"
+    },
+    "DARKENED": {
+        "rank": 772,
+        "method": "AREDL API: level ID"
+    },
+    "MicrosoftDriveThru": {
+        "rank": 771,
+        "method": "AREDL API: level ID"
+    },
+    "EnvY": {
+        "rank": 765,
+        "method": "AREDL API: level ID"
+    },
+    "trollleveltwo": {
+        "rank": 768,
+        "method": "Neighbor estimate"
+    },
+    "Falcon16": {
+        "rank": 777,
+        "method": "AREDL API: level ID"
+    },
+    "VendetTa": {
+        "rank": 778,
+        "method": "AREDL API: level ID"
+    },
+    "BladeOfJustice": {
+        "rank": 779,
+        "method": "AREDL API: level ID"
+    },
+    "Masochism": {
+        "rank": 786,
+        "method": "AREDL API: level ID"
+    },
+    "Asmodeus": {
+        "rank": 790,
+        "method": "AREDL API: level ID"
+    },
+    "SilentiumGradas": {
+        "rank": 793,
+        "method": "AREDL API: level ID"
+    },
+    "Shibui": {
+        "rank": 796,
+        "method": "AREDL API: level ID"
+    },
+    "EXPLICIT": {
+        "rank": 798,
+        "method": "AREDL API: level ID"
+    },
+    "InfiniteInversion": {
+        "rank": 800,
+        "method": "AREDL API: level ID"
+    },
+    "SakupenHell": {
+        "rank": 801,
+        "method": "AREDL API: level ID"
+    },
+    "Zinhwa": {
+        "rank": 802,
+        "method": "AREDL API: level ID"
+    },
+    "AlphaBaaX": {
+        "rank": 808,
+        "method": "AREDL API: level ID"
+    },
+    "ACHROMATISM": {
+        "rank": 809,
+        "method": "AREDL API: level ID"
+    },
+    "BetrayalOfFate": {
+        "rank": 810,
+        "method": "AREDL API: level ID"
+    },
+    "HatefulReflection": {
+        "rank": 819,
+        "method": "AREDL API: level ID"
+    },
+    "TenthCircle": {
+        "rank": 822,
+        "method": "AREDL API: level ID"
+    },
+    "phosphorescent": {
+        "rank": 827,
+        "method": "AREDL API: level ID"
+    },
+    "Carcano": {
+        "rank": 830,
+        "method": "AREDL API: level ID"
+    },
+    "Anahita": {
+        "rank": 833,
+        "method": "AREDL API: level ID"
+    },
+    "TheHellBird": {
+        "rank": 834,
+        "method": "AREDL API: level ID"
+    },
+    "OPSM1": {
+        "rank": 839,
+        "method": "AREDL API: level ID"
+    },
+    "MoltenMercury": {
+        "rank": 840,
+        "method": "AREDL API: level ID"
+    },
+    "BiohazardARtu": {
+        "rank": 845,
+        "method": "AREDL API: level ID"
+    },
+    "Astrophobia": {
+        "rank": 847,
+        "method": "AREDL API: level ID"
+    },
+    "GameOver": {
+        "rank": 851,
+        "method": "AREDL API: level ID"
+    },
+    "GewErbiX": {
+        "rank": 855,
+        "method": "AREDL API: level ID"
+    },
+    "GlacialTorrent": {
+        "rank": 858,
+        "method": "AREDL API: level ID"
+    },
+    "Untitled": {
+        "rank": 864,
+        "method": "AREDL API: level ID"
+    },
+    "Moment": {
+        "rank": 869,
+        "method": "AREDL API: level ID"
+    },
+    "Azuriteroyen": {
+        "rank": 870,
+        "method": "AREDL API: level ID"
+    },
+    "EcstasySleyGD": {
+        "rank": 872,
+        "method": "AREDL API: level ID"
+    },
+    "TempestTornado": {
+        "rank": 874,
+        "method": "AREDL API: level ID"
+    },
+    "Gravity": {
+        "rank": 875,
+        "method": "AREDL API: level ID"
+    },
+    "Bloodbath": {
+        "rank": 876,
+        "method": "AREDL API: level ID"
+    },
+    "Eon": {
+        "rank": 878,
+        "method": "AREDL API: level ID"
+    },
+    "CrimsonSlate": {
+        "rank": 876.5,
+        "method": "Neighbor estimate"
+    },
+    "Idols": {
+        "rank": 881,
+        "method": "AREDL API: level ID"
+    },
+    "AzureFiesta": {
+        "rank": 884,
+        "method": "AREDL API: level ID"
+    },
+    "QuaoarViPriN": {
+        "rank": 886,
+        "method": "AREDL API: level ID"
+    },
+    "Doppler2P": {
+        "rank": 888,
+        "method": "AREDL API: level ID"
+    },
+    "TheHellFactory": {
+        "rank": 890,
+        "method": "AREDL API: level ID"
+    },
+    "CrystalCrusher2P": {
+        "rank": 894,
+        "method": "AREDL API: level ID"
+    },
+    "LeFishe": {
+        "rank": 896,
+        "method": "AREDL API: level ID"
+    },
+    "DownBass": {
+        "rank": 897,
+        "method": "AREDL API: level ID"
+    },
+    "PROTOFLICKER": {
+        "rank": 899,
+        "method": "AREDL API: level ID"
+    },
+    "OUCH": {
+        "rank": 904,
+        "method": "AREDL API: level ID"
+    },
+    "angel": {
+        "rank": 906,
+        "method": "AREDL API: level ID"
+    },
+    "BarbarosFinale": {
+        "rank": 907,
+        "method": "AREDL API: level ID"
+    },
+    "Dyad": {
+        "rank": 908,
+        "method": "AREDL API: level ID"
+    },
+    "PrismaticHaze": {
+        "rank": 910,
+        "method": "AREDL API: level ID"
+    },
+    "SakupenJoy": {
+        "rank": 911,
+        "method": "AREDL API: level ID"
+    },
+    "ABizarrePhantasm": {
+        "rank": 916,
+        "method": "AREDL API: level ID"
+    },
+    "NeRUaL": {
+        "rank": 918,
+        "method": "AREDL API: level ID"
+    },
+    "ArtificialIdeology": {
+        "rank": 920,
+        "method": "AREDL API: level ID"
+    },
+    "ConicalDepression": {
+        "rank": 927,
+        "method": "AREDL API: level ID"
+    },
+    "Aurorathekris": {
+        "rank": 933,
+        "method": "AREDL API: level ID"
+    },
+    "EKO": {
+        "rank": 935,
+        "method": "AREDL API: level ID"
+    },
+    "EVENTHORIZON": {
+        "rank": 942,
+        "method": "AREDL API: level ID"
+    },
+    "SL8O": {
+        "rank": 943,
+        "method": "AREDL API: level ID"
+    },
+    "DreamCity": {
+        "rank": 944,
+        "method": "AREDL API: level ID"
+    },
+    "Frozen": {
+        "rank": 949,
+        "method": "AREDL API: level ID"
+    },
+    "N0": {
+        "rank": 956,
+        "method": "AREDL API: level ID"
+    },
+    "shatteredlens": {
+        "rank": 957,
+        "method": "AREDL API: level ID"
+    },
+    "GObird": {
+        "rank": 958,
+        "method": "AREDL API: level ID"
+    },
+    "ToTheBlueMoon": {
+        "rank": 959,
+        "method": "AREDL API: level ID"
+    },
+    "ihaterenn": {
+        "rank": 961,
+        "method": "AREDL API: level ID"
+    },
+    "ArcticArena": {
+        "rank": 962,
+        "method": "AREDL API: level ID"
+    },
+    "QDYNAMIX": {
+        "rank": 965,
+        "method": "AREDL API: level ID"
+    },
+    "Overtime": {
+        "rank": 975,
+        "method": "AREDL API: level ID"
+    },
+    "Karma": {
+        "rank": 976,
+        "method": "AREDL API: level ID"
+    },
+    "INNARDS": {
+        "rank": 980,
+        "method": "AREDL API: level ID"
+    },
+    "Antonymph": {
+        "rank": 983,
+        "method": "AREDL API: level ID"
+    },
+    "WaveBreaker": {
+        "rank": 987,
+        "method": "AREDL API: level ID"
+    },
+    "ETERNAL": {
+        "rank": 990,
+        "method": "AREDL API: level ID"
+    },
+    "ChillPuddy": {
+        "rank": 995,
+        "method": "AREDL API: level ID"
+    },
+    "BEELINE2P": {
+        "rank": 1005,
+        "method": "AREDL API: level ID"
+    },
+    "AllIn": {
+        "rank": 1007,
+        "method": "AREDL API: level ID"
+    },
+    "Tron": {
+        "rank": 948,
+        "method": "AREDL API: level ID"
+    },
+    "EmpressBlades": {
+        "rank": 1011,
+        "method": "AREDL API: level ID"
+    },
+    "TheFirst": {
+        "rank": 1014,
+        "method": "AREDL API: level ID"
+    },
+    "EtherealEntity": {
+        "rank": 1021,
+        "method": "AREDL API: level ID"
+    },
+    "DigitalDisarray": {
+        "rank": 1023,
+        "method": "AREDL API: level ID"
+    },
+    "TheHellDignity": {
+        "rank": 1024,
+        "method": "AREDL API: level ID"
+    },
+    "Solstice": {
+        "rank": 1026,
+        "method": "AREDL API: level ID"
+    },
+    "SigmaInterface": {
+        "rank": 1037,
+        "method": "AREDL API: level ID"
+    },
+    "Aftermath": {
+        "rank": 1038,
+        "method": "AREDL API: level ID"
+    },
+    "WeAreNotTheSame2P": {
+        "rank": 1040,
+        "method": "AREDL API: level ID"
+    },
+    "ShapeoftheSun": {
+        "rank": 1050,
+        "method": "AREDL API: level ID"
+    },
+    "TwistedTranquility": {
+        "rank": 1051,
+        "method": "AREDL API: level ID"
+    },
+    "CatPlanet": {
+        "rank": 1052,
+        "method": "AREDL API: level ID"
+    },
+    "SHATTER": {
+        "rank": 989,
+        "method": "AREDL API: level ID"
+    },
+    "PlasmaPulseIII": {
+        "rank": 1055,
+        "method": "AREDL API: level ID"
+    },
+    "ConcavedMemories": {
+        "rank": 1065,
+        "method": "AREDL API: level ID"
+    },
+    "Niflheim": {
+        "rank": 1066,
+        "method": "AREDL API: level ID"
+    },
+    "KINGSLAYER": {
+        "rank": 1068,
+        "method": "AREDL API: level ID"
+    },
+    "MaybePossiblyThing": {
+        "rank": 1069,
+        "method": "AREDL API: level ID"
+    },
+    "AnnihilationNation": {
+        "rank": 1070,
+        "method": "AREDL API: level ID"
+    },
+    "Codependence2P": {
+        "rank": 1076,
+        "method": "AREDL API: level ID"
+    },
+    "MomentaryAffection": {
+        "rank": 1077,
+        "method": "AREDL API: level ID"
+    },
+    "Libertas": {
+        "rank": 1083,
+        "method": "AREDL API: level ID"
+    },
+    "AudioExtraction": {
+        "rank": 1085,
+        "method": "AREDL API: level ID"
+    },
+    "BROWNOIX": {
+        "rank": 1086,
+        "method": "AREDL API: level ID"
+    },
+    "Betelgeuse": {
+        "rank": 1087,
+        "method": "AREDL API: level ID"
+    },
+    "BRAINROT": {
+        "rank": 1096,
+        "method": "AREDL API: level ID"
+    },
+    "Caution": {
+        "rank": 1105,
+        "method": "AREDL API: level ID"
+    },
+    "YeeSangHaeYo": {
+        "rank": 1107,
+        "method": "AREDL API: level ID"
+    },
+    "Glide": {
+        "rank": 1112,
+        "method": "AREDL API: level ID"
+    },
+    "Aureole": {
+        "rank": 1114,
+        "method": "AREDL API: level ID"
+    },
+    "Evangelion": {
+        "rank": 1116,
+        "method": "AREDL API: level ID"
+    },
+    "SLAYMOMENT": {
+        "rank": 1118,
+        "method": "AREDL API: level ID"
+    },
+    "HeartbeatKrmaL": {
+        "rank": 1119,
+        "method": "AREDL API: level ID"
+    },
+    "DeathSentence": {
+        "rank": 1124,
+        "method": "AREDL API: level ID"
+    },
+    "mewhenmachinegang2P": {
+        "rank": 1128,
+        "method": "AREDL API: level ID"
+    },
+    "Warning": {
+        "rank": 1132,
+        "method": "AREDL API: level ID"
+    },
+    "Daydream": {
+        "rank": 1133,
+        "method": "AREDL API: level ID"
+    },
+    "ToTheStarsII": {
+        "rank": 1139,
+        "method": "AREDL API: level ID"
+    },
+    "Apparition": {
+        "rank": 1134,
+        "method": "AREDL API: level ID"
+    },
+    "SidesOfMyMind2P": {
+        "rank": 1140,
+        "method": "AREDL API: level ID"
+    },
+    "InstantExecution": {
+        "rank": 1141,
+        "method": "AREDL API: level ID"
+    },
+    "UnderLavaland": {
+        "rank": 1145,
+        "method": "AREDL API: level ID"
+    },
+    "Reflective": {
+        "rank": 1147,
+        "method": "AREDL API: level ID"
+    },
+    "DisastrousDownpour": {
+        "rank": 1152,
+        "method": "AREDL API: level ID"
+    },
+    "Vexatious": {
+        "rank": 1153,
+        "method": "AREDL API: level ID"
+    },
+    "WMWFv2": {
+        "rank": 1154,
+        "method": "AREDL API: level ID"
+    },
+    "Specthys2P": {
+        "rank": 1156,
+        "method": "AREDL API: level ID"
+    },
+    "Planemap2p": {
+        "rank": 1159,
+        "method": "AREDL API: level ID"
+    },
+    "HydraulicOverdrive": {
+        "rank": 1160,
+        "method": "AREDL API: level ID"
+    },
+    "Impasse": {
+        "rank": 1163,
+        "method": "AREDL API: level ID"
+    },
+    "EX": {
+        "rank": 1164,
+        "method": "AREDL API: level ID"
+    },
+    "Dualist2P": {
+        "rank": 1168,
+        "method": "AREDL API: level ID"
+    },
+    "Tenkai2P": {
+        "rank": 1171,
+        "method": "AREDL API: level ID"
+    },
+    "WelcomeToGDNews": {
+        "rank": 1173,
+        "method": "AREDL API: level ID"
+    },
+    "1330x": {
+        "rank": 1174,
+        "method": "AREDL API: level ID"
+    },
+    "TORNADO": {
+        "rank": 1176,
+        "method": "AREDL API: level ID"
+    },
+    "PumpedUpKicks": {
+        "rank": 1186,
+        "method": "AREDL API: level ID"
+    },
+    "Cupid": {
+        "rank": 1190,
+        "method": "AREDL API: level ID"
+    },
+    "Sleepwalking": {
+        "rank": 1191,
+        "method": "AREDL API: level ID"
+    },
+    "ThoughtlessSpace": {
+        "rank": 1193,
+        "method": "AREDL API: level ID"
+    },
+    "LonelyLights": {
+        "rank": 1197,
+        "method": "AREDL API: level ID"
+    },
+    "FrightfulMelody": {
+        "rank": 1198,
+        "method": "AREDL API: level ID"
+    },
+    "4Elements": {
+        "rank": 1175,
+        "method": "AREDL API: level ID"
+    },
+    "AnotherPhase": {
+        "rank": 1203,
+        "method": "AREDL API: level ID"
+    },
+    "GrillKill": {
+        "rank": 1204,
+        "method": "AREDL API: level ID"
+    },
+    "PoundTown": {
+        "rank": 1205,
+        "method": "AREDL API: level ID"
+    },
+    "sarthix": {
+        "rank": 1209,
+        "method": "AREDL API: level ID"
+    },
+    "Armageddon": {
+        "rank": 1223,
+        "method": "AREDL API: level ID"
+    },
+    "IH8": {
+        "rank": 1231,
+        "method": "AREDL API: level ID"
+    },
+    "nowdead": {
+        "rank": 1232,
+        "method": "AREDL API: level ID"
+    },
+    "Semicolon3": {
+        "rank": 1233,
+        "method": "AREDL API: level ID"
+    },
+    "INEVERDREAM": {
+        "rank": 1234,
+        "method": "AREDL API: level ID"
+    },
+    "NecropoliX": {
+        "rank": 1235,
+        "method": "AREDL API: level ID"
+    },
+    "ArtificialDream": {
+        "rank": 1236,
+        "method": "AREDL API: level ID"
+    },
+    "NorthernEssence": {
+        "rank": 1239,
+        "method": "AREDL API: level ID"
+    },
+    "TUAPEKA": {
+        "rank": 1240,
+        "method": "AREDL API: level ID"
+    },
+    "TheAntimatter": {
+        "rank": 1241,
+        "method": "AREDL API: level ID"
+    },
+    "OnceAgain": {
+        "rank": 1245,
+        "method": "AREDL API: level ID"
+    },
+    "Hurricane": {
+        "rank": 1248,
+        "method": "AREDL API: level ID"
+    },
+    "FallingUp": {
+        "rank": 1250,
+        "method": "AREDL API: level ID"
+    },
+    "FairMorning": {
+        "rank": 1251,
+        "method": "AREDL API: level ID"
+    },
+    "Retention": {
+        "rank": 1252,
+        "method": "AREDL API: level ID"
+    },
+    "Fexty": {
+        "rank": 1253,
+        "method": "AREDL API: level ID"
+    },
+    "SUBVERSIVE": {
+        "rank": 1254,
+        "method": "AREDL API: level ID"
+    },
+    "Marlbororeds": {
+        "rank": 1256,
+        "method": "AREDL API: level ID"
+    },
+    "GentlemensClique2P": {
+        "rank": 1257,
+        "method": "AREDL API: level ID"
+    },
+    "SteelTerrors": {
+        "rank": 1260,
+        "method": "AREDL API: level ID"
+    },
+    "QuadraticFunction": {
+        "rank": 1261,
+        "method": "AREDL API: level ID"
+    },
+    "TMWNE": {
+        "rank": 1262,
+        "method": "AREDL API: level ID"
+    },
+    "standinthesnow": {
+        "rank": 1267,
+        "method": "AREDL API: level ID"
+    },
+    "MANIX": {
+        "rank": 1274,
+        "method": "AREDL API: level ID"
+    },
+    "Acrozis": {
+        "rank": 1275,
+        "method": "AREDL API: level ID"
+    },
+    "Gaming35": {
+        "rank": 1277,
+        "method": "AREDL API: level ID"
+    },
+    "headlock": {
+        "rank": 1283,
+        "method": "AREDL API: level ID"
+    },
+    "TheUltimatePhase": {
+        "rank": 1285,
+        "method": "AREDL API: level ID"
+    },
+    "Aksion": {
+        "rank": 1286,
+        "method": "AREDL API: level ID"
+    },
+    "Psychotic": {
+        "rank": 1287,
+        "method": "AREDL API: level ID"
+    },
+    "BYE": {
+        "rank": 1290,
+        "method": "AREDL API: level ID"
+    },
+    "BrokenSignal": {
+        "rank": 1294,
+        "method": "AREDL API: level ID"
+    },
+    "INFLAMMABLEINFUSION": {
+        "rank": 1295,
+        "method": "AREDL API: level ID"
+    },
+    "Volume": {
+        "rank": 1296,
+        "method": "AREDL API: level ID"
+    },
+    "AuraDuque01": {
+        "rank": 1298,
+        "method": "AREDL API: level ID"
+    },
+    "Reverence": {
+        "rank": 1300,
+        "method": "AREDL API: level ID"
+    },
+    "On1yCub3": {
+        "rank": 1303,
+        "method": "AREDL API: level ID"
+    },
+    "Napalm": {
+        "rank": 1305,
+        "method": "AREDL API: level ID"
+    },
+    "TechManifestation": {
+        "rank": 1308,
+        "method": "AREDL API: level ID"
+    },
+    "ElectroLux": {
+        "rank": 1310,
+        "method": "AREDL API: level ID"
+    },
+    "BoredWalk": {
+        "rank": 1315,
+        "method": "AREDL API: level ID"
+    },
+    "EnlightenedMemories": {
+        "rank": 1316,
+        "method": "AREDL API: level ID"
+    },
+    "ROW": {
+        "rank": 1319,
+        "method": "AREDL API: level ID"
+    },
+    "LaLlorona": {
+        "rank": 1320,
+        "method": "AREDL API: level ID"
+    },
+    "Vacant": {
+        "rank": 1325,
+        "method": "AREDL API: level ID"
+    },
+    "FirePowerMrLorenzo": {
+        "rank": 1328,
+        "method": "AREDL API: level ID"
+    },
+    "SHURIMA": {
+        "rank": 1331,
+        "method": "AREDL API: level ID"
+    },
+    "ILOVECYAN": {
+        "rank": 1333,
+        "method": "AREDL API: level ID"
+    },
+    "RedWorldRebirth": {
+        "rank": 1334,
+        "method": "AREDL API: level ID"
+    },
+    "Backlights": {
+        "rank": 1335,
+        "method": "AREDL API: level ID"
+    },
+    "ClownControl": {
+        "rank": 1341,
+        "method": "AREDL API: level ID"
+    },
+    "EvilDepths": {
+        "rank": 1344,
+        "method": "AREDL API: level ID"
+    },
+    "Diligence": {
+        "rank": 1347,
+        "method": "AREDL API: level ID"
+    },
+    "Breakout": {
+        "rank": 1350,
+        "method": "AREDL API: level ID"
+    },
+    "JRJRJR": {
+        "rank": 1354,
+        "method": "AREDL API: level ID"
+    },
+    "Doradura": {
+        "rank": 1360,
+        "method": "AREDL API: level ID"
+    },
+    "Projectalter": {
+        "rank": 1361,
+        "method": "AREDL API: level ID"
+    },
+    "DeceptionDive": {
+        "rank": 1364,
+        "method": "AREDL API: level ID"
+    },
+    "Reanimate": {
+        "rank": 1365,
+        "method": "AREDL API: level ID"
+    },
+    "AwakeningHorus": {
+        "rank": 1366,
+        "method": "AREDL API: level ID"
+    },
+    "CrowdControl": {
+        "rank": 1367,
+        "method": "AREDL API: level ID"
+    },
+    "FULLPOWER": {
+        "rank": 1369,
+        "method": "AREDL API: level ID"
+    },
+    "aetherZeptoz": {
+        "rank": 1372,
+        "method": "AREDL API: level ID"
+    },
+    "AirTech": {
+        "rank": 1373,
+        "method": "AREDL API: level ID"
+    },
+    "EZR": {
+        "rank": 1374,
+        "method": "AREDL API: level ID"
+    },
+    "EliteZRebirth": {
+        "rank": 1374,
+        "method": "AREDL API: level ID"
+    },
+    "CYCLONE": {
+        "rank": 1375,
+        "method": "AREDL API: level ID"
+    },
+    "FanTasticLand": {
+        "rank": 1378,
+        "method": "AREDL API: level ID"
+    },
+    "Faith": {
+        "rank": 1380,
+        "method": "AREDL API: level ID"
+    },
+    "MalwareII": {
+        "rank": 1382,
+        "method": "AREDL API: level ID"
+    },
+    "PolishAlphabet": {
+        "rank": 1384,
+        "method": "AREDL API: level ID"
+    },
+    "TROLLMACHINE": {
+        "rank": 1385,
+        "method": "AREDL API: level ID"
+    },
+    "itback": {
+        "rank": 1389,
+        "method": "AREDL API: level ID"
+    },
+    "NightParty": {
+        "rank": 1390,
+        "method": "AREDL API: level ID"
+    },
+    "FinKor": {
+        "rank": 1391,
+        "method": "AREDL API: level ID"
+    },
+    "Voided": {
+        "rank": 1394,
+        "method": "AREDL API: level ID"
+    },
+    "UltraSans": {
+        "rank": 1395,
+        "method": "AREDL API: level ID"
+    },
+    "Obscura": {
+        "rank": 1397,
+        "method": "AREDL API: level ID"
+    },
+    "UnknownCivilization": {
+        "rank": 1398,
+        "method": "AREDL API: level ID"
+    },
+    "Vignette": {
+        "rank": 1402,
+        "method": "AREDL API: level ID"
+    },
+    "ColorBeam": {
+        "rank": 1406,
+        "method": "AREDL API: level ID"
+    },
+    "Explosion": {
+        "rank": 1410,
+        "method": "AREDL API: level ID"
+    },
+    "Allegiance": {
+        "rank": 1411,
+        "method": "AREDL API: level ID"
+    },
+    "TGII": {
+        "rank": 1414,
+        "method": "AREDL API: level ID"
+    },
+    "Clocktower": {
+        "rank": 1422,
+        "method": "AREDL API: level ID"
+    },
+    "Hypersonic": {
+        "rank": 1423,
+        "method": "AREDL API: level ID"
+    },
+    "Falsch": {
+        "rank": 1425,
+        "method": "AREDL API: level ID"
+    },
+    "JustDANCE": {
+        "rank": 1427,
+        "method": "AREDL API: level ID"
+    },
+    "BrunoMars": {
+        "rank": 1430,
+        "method": "AREDL API: level ID"
+    },
+    "Uplink": {
+        "rank": 1431,
+        "method": "AREDL API: level ID"
+    },
+    "Expedition": {
+        "rank": 1437,
+        "method": "AREDL API: level ID"
+    },
+    "MelonRiver": {
+        "rank": 1438,
+        "method": "AREDL API: level ID"
+    },
+    "Hydratic": {
+        "rank": 1446,
+        "method": "AREDL API: level ID"
+    },
+    "MtM": {
+        "rank": 1448,
+        "method": "AREDL API: level ID"
+    },
+    "Doop": {
+        "rank": 1450,
+        "method": "AREDL API: level ID"
+    },
+    "VirtualCollapse": {
+        "rank": 1452,
+        "method": "AREDL API: level ID"
+    },
+    "ThunderAlphabet": {
+        "rank": 1453,
+        "method": "AREDL API: level ID"
+    },
+    "Redemption": {
+        "rank": 1454,
+        "method": "AREDL API: level ID"
+    },
+    "Robi": {
+        "rank": 1457,
+        "method": "AREDL API: level ID"
+    },
+    "boson": {
+        "rank": 1459,
+        "method": "AREDL API: level ID"
+    },
+    "Castling": {
+        "rank": 1460,
+        "method": "AREDL API: level ID"
+    },
+    "BROOKLYNBLOODPOP": {
+        "rank": 1461,
+        "method": "AREDL API: level ID"
+    },
+    "AcropoliX": {
+        "rank": 1462,
+        "method": "AREDL API: level ID"
+    },
+    "Incipient": {
+        "rank": 1466,
+        "method": "AREDL API: level ID"
+    },
+    "TUD": {
+        "rank": 1467,
+        "method": "AREDL API: level ID"
+    },
+    "Overlord": {
+        "rank": 1468,
+        "method": "AREDL API: level ID"
+    },
+    "MELTDOWN": {
+        "rank": 1469,
+        "method": "AREDL API: level ID"
+    },
+    "Helios": {
+        "rank": 1470,
+        "method": "AREDL API: level ID"
+    },
+    "HiddenintheSand": {
+        "rank": 1472,
+        "method": "AREDL API: level ID"
+    },
+    "robotchiefexposal": {
+        "rank": 1473,
+        "method": "AREDL API: level ID"
+    },
+    "Fishe": {
+        "rank": 1474,
+        "method": "AREDL API: level ID"
+    },
+    "Niflhel": {
+        "rank": 1476,
+        "method": "AREDL API: level ID"
+    },
+    "NEBULA": {
+        "rank": 1477,
+        "method": "AREDL API: level ID"
+    },
+    "Uprise": {
+        "rank": 1481,
+        "method": "AREDL API: level ID"
+    },
+    "violetwall": {
+        "rank": 1482,
+        "method": "AREDL API: level ID"
+    },
+    "Disruption": {
+        "rank": 1483,
+        "method": "AREDL API: level ID"
+    },
+    "FFG": {
+        "rank": 1464,
+        "method": "AREDL API: level ID"
+    },
+    "FISHFISHGODMODE": {
+        "rank": 1464,
+        "method": "AREDL API: level ID"
+    },
+    "Realtered": {
+        "rank": 1484,
+        "method": "AREDL API: level ID"
+    },
+    "Clarity": {
+        "rank": 1485,
+        "method": "AREDL API: level ID"
+    },
+    "TTS": {
+        "rank": 1488,
+        "method": "AREDL API: level ID"
+    },
+    "DarkOdyssey": {
+        "rank": 1489,
+        "method": "AREDL API: level ID"
+    },
+    "Cosmorush21": {
+        "rank": 1490,
+        "method": "AREDL API: level ID"
+    },
+    "BrimtanicParadise": {
+        "rank": 1492,
+        "method": "AREDL API: level ID"
+    },
+    "StopBreathing": {
+        "rank": 1495,
+        "method": "AREDL API: level ID"
+    },
+    "Plasmatic": {
+        "rank": 1496,
+        "method": "AREDL API: level ID"
+    },
+    "LightsOut": {
+        "rank": 1497,
+        "method": "AREDL API: level ID"
+    },
+    "Bangarang": {
+        "rank": 1498,
+        "method": "AREDL API: level ID"
+    },
+    "THISCITYLIT": {
+        "rank": 1501,
+        "method": "AREDL API: level ID"
+    },
+    "Tesseract": {
+        "rank": 1504,
+        "method": "AREDL API: level ID"
+    },
+    "Reverie": {
+        "rank": 1506,
+        "method": "AREDL API: level ID"
+    },
+    "EightoX": {
+        "rank": 1508,
+        "method": "AREDL API: level ID"
+    },
+    "8oX": {
+        "rank": 1508,
+        "method": "AREDL API: level ID"
+    },
+    "Ion": {
+        "rank": 1509,
+        "method": "AREDL API: level ID"
+    },
+    "CLGB": {
+        "rank": 1513,
+        "method": "AREDL API: level ID"
+    },
+    "FinalRound": {
+        "rank": 1514,
+        "method": "AREDL API: level ID"
+    },
+    "Penombre": {
+        "rank": 1515,
+        "method": "AREDL API: level ID"
+    },
+    "GrandEclipse": {
+        "rank": 1516,
+        "method": "AREDL API: level ID"
+    },
+    "ForbiddenIsle": {
+        "rank": 1519,
+        "method": "AREDL API: level ID"
+    },
+    "TheLostExistence": {
+        "rank": 1521,
+        "method": "AREDL API: level ID"
+    },
+    "Insaction": {
+        "rank": 1522,
+        "method": "AREDL API: level ID"
+    },
+    "NoveCerchi": {
+        "rank": 1524,
+        "method": "AREDL API: level ID"
+    },
+    "Snowdrift": {
+        "rank": 1529,
+        "method": "AREDL API: level ID"
+    },
+    "Corrosion": {
+        "rank": 1531,
+        "method": "AREDL API: level ID"
+    },
+    "DEADOFNIGHT": {
+        "rank": 1532,
+        "method": "AREDL API: level ID"
+    },
+    "verisimilitude": {
+        "rank": 1534,
+        "method": "AREDL API: level ID"
+    },
+    "SpectralRender": {
+        "rank": 1529.5,
+        "method": "Neighbor estimate"
+    },
+    "verismilitude": {
+        "rank": 1534,
+        "method": "AREDL API: level ID"
+    },
+    "TheFlawless": {
+        "rank": 1456,
+        "method": "AREDL API: level ID"
+    },
+    "Malevolent": {
+        "rank": 1535,
+        "method": "AREDL API: level ID"
+    },
+    "phantasmagoria-whlt": {
+        "rank": 1538,
+        "method": "AREDL API: level ID"
+    },
+    "FdUnnerfed": {
+        "rank": 1534,
+        "method": "Neighbor estimate"
+    },
+    "CONVOLVER": {
+        "rank": 1540,
+        "method": "AREDL API: level ID"
+    },
+    "Cataclysm": {
+        "rank": 1543,
+        "method": "AREDL API: level ID"
+    },
+    "HeatSeeker": {
+        "rank": 1544,
+        "method": "AREDL API: level ID"
+    },
+    "LostLove": {
+        "rank": 1547,
+        "method": "AREDL API: level ID"
+    },
+    "Komodo": {
+        "rank": 1556,
+        "method": "AREDL API: level ID"
+    },
+    "Voluto": {
+        "rank": 1559,
+        "method": "AREDL API: level ID"
+    },
+    "gooberland": {
+        "rank": 1561,
+        "method": "AREDL API: level ID"
+    },
+    "GLISTEN": {
+        "rank": 1562,
+        "method": "AREDL API: level ID"
+    },
+    "Alcatraz": {
+        "rank": 1569,
+        "method": "AREDL API: level ID"
+    },
+    "Proteus": {
+        "rank": 1570,
+        "method": "AREDL API: level ID"
+    },
+    "eclipse": {
+        "rank": 1571,
+        "method": "AREDL API: level ID"
+    },
+    "9blue": {
+        "rank": 1572,
+        "method": "AREDL API: level ID"
+    },
+    "CognitiveCapacity": {
+        "rank": 1574,
+        "method": "AREDL API: level ID"
+    },
+    "TwoZero": {
+        "rank": 1577,
+        "method": "AREDL API: level ID"
+    },
+    "FEELALIVE": {
+        "rank": 1576,
+        "method": "AREDL API: level ID"
+    },
+    "ShimmeringChamber": {
+        "rank": 1578,
+        "method": "AREDL API: level ID"
+    },
+    "AzuriteSillow": {
+        "rank": 1579,
+        "method": "AREDL API: level ID"
+    },
+    "Paralysis": {
+        "rank": 1580,
+        "method": "AREDL API: level ID"
+    },
+    "FlappyDynamixII": {
+        "rank": 1581,
+        "method": "AREDL API: level ID"
+    },
+    "MistyMountains": {
+        "rank": 1603,
+        "method": "AREDL API: level ID"
+    },
+    "TDA": {
+        "rank": 1585,
+        "method": "AREDL API: level ID"
+    },
+    "FinalEpilogue": {
+        "rank": 1583,
+        "method": "AREDL API: level ID"
+    },
+    "bunniesiguess": {
+        "rank": 1588,
+        "method": "AREDL API: level ID"
+    },
+    "NoSurvivors": {
+        "rank": 1591,
+        "method": "AREDL API: level ID"
+    },
+    "ArtificialClimb": {
+        "rank": 1592,
+        "method": "AREDL API: level ID"
+    },
+    "Decay": {
+        "rank": 1593,
+        "method": "AREDL API: level ID"
+    },
+    "TANTRUM": {
+        "rank": 1594,
+        "method": "AREDL API: level ID"
+    },
+    "FunFriday": {
+        "rank": 1596,
+        "method": "AREDL API: level ID"
+    },
+    "Wavetrip": {
+        "rank": 1597,
+        "method": "AREDL API: level ID"
+    },
+    "Sephtis": {
+        "rank": 1598,
+        "method": "AREDL API: level ID"
+    },
+    "SIGSEGV": {
+        "rank": 1600,
+        "method": "AREDL API: level ID"
+    },
+    "MysticBounds": {
+        "rank": 1601,
+        "method": "AREDL API: level ID"
+    },
+    "Mizureta": {
+        "rank": 1602,
+        "method": "AREDL API: level ID"
+    },
+    "niwa": {
+        "rank": 1607,
+        "method": "AREDL API: level ID"
+    },
+    "WithoutU": {
+        "rank": 1608,
+        "method": "AREDL API: level ID"
+    },
+    "JeonGi": {
+        "rank": 1609,
+        "method": "AREDL API: level ID"
+    },
+    "Prismatic": {
+        "rank": 1611,
+        "method": "AREDL API: level ID"
+    },
+    "DevilsDisco": {
+        "rank": 1612,
+        "method": "AREDL API: level ID"
+    },
+    "lezicuv": {
+        "rank": 1617,
+        "method": "AREDL API: level ID"
+    },
+    "MeLinA": {
+        "rank": 1542,
+        "method": "AREDL API: level ID"
+    },
+    "NostalgicOverdrive": {
+        "rank": 1584,
+        "method": "AREDL API: level ID"
+    },
+    "memoriesIII": {
+        "rank": 1618,
+        "method": "AREDL API: level ID"
+    },
+    "Pentakill": {
+        "rank": 1619,
+        "method": "AREDL API: level ID"
+    },
+    "BangGang2P": {
+        "rank": 1620,
+        "method": "AREDL API: level ID"
+    },
+    "BasedGang2P": {
+        "rank": 1621,
+        "method": "AREDL API: level ID"
+    },
+    "Raindance": {
+        "rank": 1622,
+        "method": "AREDL API: level ID"
+    },
+    "BRUTAL": {
+        "rank": 1623,
+        "method": "AREDL API: level ID"
+    },
+    "thct": {
+        "rank": 1624,
+        "method": "AREDL API: level ID"
+    },
+    "BRAINWASH": {
+        "rank": 1625,
+        "method": "AREDL API: level ID"
+    },
+    "TrollLevel": {
+        "rank": 1626,
+        "method": "AREDL API: level ID"
+    },
+    "WhiteAlbumUnnerfed": {
+        "rank": 1618.5,
+        "method": "Neighbor estimate"
+    },
+    "ShineForMe": {
+        "rank": 1627,
+        "method": "AREDL API: level ID"
+    },
+    "Lone": {
+        "rank": 1629,
+        "method": "AREDL API: level ID"
+    },
+    "TheWingedSword": {
+        "rank": 1630,
+        "method": "AREDL API: level ID"
+    },
+    "PARADISEPOINT": {
+        "rank": 1631,
+        "method": "AREDL API: level ID"
+    },
+    "TranLaLuot": {
+        "rank": 1632,
+        "method": "AREDL API: level ID"
+    },
+    "JumpingDemons": {
+        "rank": 1633,
+        "method": "AREDL API: level ID"
+    },
+    "Horros2P": {
+        "rank": 1635,
+        "method": "AREDL API: level ID"
+    },
+    "thesuperhotdog": {
+        "rank": 1636,
+        "method": "AREDL API: level ID"
+    },
+    "SweaterWeather": {
+        "rank": 1638,
+        "method": "AREDL API: level ID"
+    },
+    "squeak": {
+        "rank": 1639,
+        "method": "AREDL API: level ID"
+    },
+    "Acu": {
+        "rank": 1640,
+        "method": "AREDL API: level ID"
+    },
+    "ThroughtheDecay": {
+        "rank": 1642,
+        "method": "AREDL API: level ID"
+    },
+    "Precipitance": {
+        "rank": 1643,
+        "method": "AREDL API: level ID"
+    },
+    "RedWorld": {
+        "rank": 1644,
+        "method": "AREDL API: level ID"
+    },
+    "rauchkammer": {
+        "rank": 1645,
+        "method": "AREDL API: level ID"
+    },
+    "DOUBLEDYNAMO2P": {
+        "rank": 1646,
+        "method": "AREDL API: level ID"
+    }
+}
