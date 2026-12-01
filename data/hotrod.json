@@ -2,10 +2,16 @@
     "id": 95355264,
     "name": "hot rod",
     "author": "stcubing",
-    "creators": ["(User redacted)", "Turnernator", "fajhfkdskl‬", "arclight", "JaSonic", "stcubing", "nadire", "Mari", "clay112"],
+    "creators": ["(User redacted)", "Turnernator", "fajhfkdskl", "arclight", "JaSonic", "stcubing", "nadire", "Mari", "clay112"],
     "verifier": "Altaspooneus",
     "verification": "https://www.youtube.com/watch?v=4SoeYc4yE3w",
     "percentToQualify": "100",
     "password": "Free To Copy",
-    "records": []
+    "records": [
+        {
+            "user": "fusion425",
+            "link": "https://www.youtube.com/watch?v=9qjq7IU7_Qc",
+            "percent": 100
+        }
+    ]
 }
