@@ -7,5 +7,11 @@
     "verification": "https://youtu.be/fDY3Z7VEUng?si=CyzGp7KT2K2sM3mM",
     "percentToQualify": "100",
     "password": "Free To Copy",
-    "records": []
+    "records": [
+        {
+            "user": "fusion425",
+            "link": "https://www.youtube.com/watch?v=duqPX3fMpPI",
+            "percent": 100
+        }
+    ]
 }
