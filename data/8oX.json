@@ -1,0 +1,35 @@
+{
+    "id": 39641092,
+    "name": "8o X",
+    "author": "f3lixsram",
+    "creators": [
+        "Yakimaru",
+        "f3lixsram"
+    ],
+    "verifier": "fusion425",
+    "verification": "https://www.youtube.com/watch?v=1rJdgM7NcJg",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "ProudGiraffe",
+            "link": "",
+            "percent": 100
+        },
+        {
+            "user": "Ghastly",
+            "link": "",
+            "percent": 100
+        },
+        {
+            "user": "Dreamlight",
+            "link": "",
+            "percent": 100
+        },
+        {
+            "user": "Altaspooneus",
+            "link": "https://www.youtube.com/watch?v=25rvwUocoo8",
+            "percent": 100
+        }
+    ]
+}

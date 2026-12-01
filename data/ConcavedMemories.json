@@ -2,10 +2,21 @@
     "id": 57559425,
     "name": "Concaved Memories",
     "author": "CairoX",
-    "creators": ["Helpegasus", "DonutTV", "CairoX", "iNubble"],
+    "creators": [
+        "Helpegasus",
+        "DonutTV",
+        "CairoX",
+        "iNubble"
+    ],
     "verifier": "Jamar",
     "verification": "https://www.youtube.com/watch?v=smez5j8fHro&t=8s",
     "percentToQualify": "100",
     "password": "Free To Copy",
-    "records": []
+    "records": [
+        {
+            "user": "fusion425",
+            "link": "https://www.youtube.com/watch?v=uacPpqU7VpI",
+            "percent": 100
+        }
+    ]
 }

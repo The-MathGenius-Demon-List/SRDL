@@ -2,10 +2,23 @@
     "id": 61997741,
     "name": "Biohazard (ARtu)",
     "author": "ARtu",
-    "creators": ["guleshelt", "Ka1ns", "Maitnary", "Andr1x", "silver", "Artumanka"],
+    "creators": [
+        "guleshelt",
+        "Ka1ns",
+        "Maitnary",
+        "Andr1x",
+        "silver",
+        "Artumanka"
+    ],
     "verifier": "Dreamlight",
     "verification": "https://youtu.be/x2JOy3owBU8?si=BQLVW3GdjXKby0UD",
     "percentToQualify": "100",
     "password": "Free To Copy",
-    "records": []
+    "records": [
+        {
+            "user": "fusion425",
+            "link": "https://www.youtube.com/watch?v=BwJSYTHJ7rc",
+            "percent": 100
+        }
+    ]
 }
