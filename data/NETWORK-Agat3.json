@@ -2,7 +2,11 @@
     "id": 95176417,
     "name": "NETWORK (Agat3)",
     "author": "Agat3",
-    "creators": [],
+    "creators": [
+        "Agat3",
+        "Kaza",
+        "theworldofme"
+    ],
     "verifier": "fusion425",
     "verification": "https://www.youtube.com/watch?v=734pdXjnez0",
     "percentToQualify": "74",

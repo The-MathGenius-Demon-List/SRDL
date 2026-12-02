@@ -2,7 +2,12 @@
     "id": 94858072,
     "name": "The Wonder of You",
     "author": "HangerLord",
-    "creators": [],
+    "creators": [
+        "Victurkey",
+        "HangerLord",
+        "Helix",
+        "fusion425"
+    ],
     "verifier": "fusion425",
     "verification": "https://www.youtube.com/watch?v=vzla-9NGvHg",
     "percentToQualify": "73",
