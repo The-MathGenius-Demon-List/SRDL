@@ -27,6 +27,10 @@
         "rank": 27,
         "method": "AREDL API: level ID"
     },
+    "Fiberglass": {
+        "rank": 32,
+        "method": "Neighbor estimate"
+    },
     "Kyouki": {
         "rank": 33,
         "method": "AREDL API: level ID"
