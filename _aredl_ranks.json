@@ -485,7 +485,7 @@
     },
      "FPU": {
         "rank": 340,
-        "method": "AREDL API: level ID"
+        "method": "Neighbor estimate"
     },
     "Calamity": {
         "rank": 342,
