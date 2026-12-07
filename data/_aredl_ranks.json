@@ -523,6 +523,10 @@
         "rank": 339,
         "method": "AREDL API: level ID"
     },
+    "FirePowerUNLEASHED": {
+        "rank": 341,
+        "method": "Neighbor estimate"
+    },
     "Calamity": {
         "rank": 342,
         "method": "AREDL API: level ID"
