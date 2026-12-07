@@ -483,6 +483,10 @@
         "rank": 339,
         "method": "AREDL API: level ID"
     },
+     "FPU": {
+        "rank": 340,
+        "method": "AREDL API: level ID"
+    },
     "Calamity": {
         "rank": 342,
         "method": "AREDL API: level ID"
