@@ -1539,6 +1539,10 @@
         "rank": 993,
         "method": "AREDL API: level ID"
     },
+    "TWOHANDSREQUIRED": {
+        "rank": 996,
+        "method": "AREDL API: level ID"
+    },
     "ChillPuddy": {
         "rank": 998,
         "method": "AREDL API: level ID"
