@@ -18,6 +18,12 @@
             "user": "fusion425",
             "link": "https://www.youtube.com/watch?v=uXHnLbZuJ4A",
             "percent": 100
+        },
+        {
+            "user": "Rectic",
+            "link": "",
+            "startPercent": 25,
+            "percent": 100
         }
     ]
 }
