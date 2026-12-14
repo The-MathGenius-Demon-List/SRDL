@@ -8,5 +8,11 @@
     "percentToQualify": "50",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "WhiteChocolate",
+            "link": "",
+            "startPercent": 40,
+            "percent": 100
+        }
     ]
 }
