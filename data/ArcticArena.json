@@ -8,5 +8,10 @@
     "percentToQualify": "100",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "Blaze",
+            "link": "https://www.youtube.com/watch?v=gcyPVhexTZY&pp=wgIGCgQQAhgB",
+            "percent": 100
+        }
     ]
 }
