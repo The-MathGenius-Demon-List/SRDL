@@ -7,5 +7,11 @@
     "verification": "https://www.youtube.com/watch?v=sM8eyoEC8a8",
     "percentToQualify": "100",
     "password": "Free To Copy",
-    "records": []
+    "records": [
+        {
+            "user": "Xeiro",
+            "link": "https://www.youtube.com/watch?v=iqvfveYGdTY",
+            "percent": 100
+        }
+    ]
 }
