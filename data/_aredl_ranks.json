@@ -2323,10 +2323,6 @@
         "rank": 1501,
         "method": "AREDL API: level ID"
     },
-    "FFG": {
-        "rank": 1482,
-        "method": "AREDL API: level ID"
-    },
     "Cure": {
         "rank": 1464,
         "method": "Neighbor estimate"
