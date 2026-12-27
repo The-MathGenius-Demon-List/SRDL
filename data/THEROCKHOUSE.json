@@ -3,14 +3,14 @@
     "name": "THE ROCK HOUSE",
     "author": "pla",
     "creators": [],
-    "verifier": "TheGoldenBo",
-    "verification": "https://www.youtube.com/watch?v=KNLpdEk7yaU",
+    "verifier": "fusion425",
+    "verification": "https://youtu.be/skbCrS4C_U4?si=XytcdbUZJQXOpprr",
     "percentToQualify": "49",
     "password": "Free To Copy",
     "records": [
         {
-            "user": "fusion425",
-            "link": "https://youtu.be/skbCrS4C_U4?si=XytcdbUZJQXOpprr",
+            "user": "TheGoldenBo",
+            "link": "https://www.youtube.com/watch?v=KNLpdEk7yaU",
             "percent": 100
         }
     ]
