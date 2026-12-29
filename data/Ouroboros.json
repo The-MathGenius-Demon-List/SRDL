@@ -10,8 +10,13 @@
     "records": [
         {
             "user": "Zyphyr",
-            "link": "",
+            "link": "https://www.youtube.com/watch?v=mutQSviZJnA",
             "percent": 100
-        }
+        },
+        {
+            "user": "Altaspooneus",
+            "link": "https://www.youtube.com/watch?v=7MoPmuX6UHA",
+            "percent": 100
+        }        
     ]
 }
