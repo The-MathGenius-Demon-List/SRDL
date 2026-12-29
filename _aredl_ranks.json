@@ -1713,7 +1713,7 @@
     },
     "QuantumCircles2P": {
         "rank": 1169.5,
-        "method": "Estimate from neighboring AREDL levels"
+        "method": "Neighbor estimate"
     },
     "Tenkai2P": {
         "rank": 1171,
