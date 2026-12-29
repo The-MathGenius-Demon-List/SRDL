@@ -2383,8 +2383,12 @@
         "rank": 1543,
         "method": "AREDL API: level ID"
     },
-    "HeatSeeker": {
+    "2MYCORE": {
         "rank": 1544,
+        "method": "AREDL API: level ID"
+    },
+    "HeatSeeker": {
+        "rank": 1545,
         "method": "AREDL API: level ID"
     },
     "LostLove": {
