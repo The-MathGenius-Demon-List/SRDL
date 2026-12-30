@@ -1779,10 +1779,6 @@
         "rank": 1178,
         "method": "AREDL API: level ID"
     },
-    "QuantumCircles2P": {
-        "rank": 1179.5,
-        "method": "Neighbor estimate"
-    },
     "Tenkai2P": {
         "rank": 1181,
         "method": "AREDL API: level ID"
@@ -2729,6 +2725,10 @@
     },
     "squeak": {
         "rank": 1659,
+        "method": "AREDL API: level ID"
+    },
+    "QuantumCircles2P": {
+        "rank": 1659.5,
         "method": "AREDL API: level ID"
     },
     "Acu": {
